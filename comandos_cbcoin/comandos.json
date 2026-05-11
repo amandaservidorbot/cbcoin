@@ -1,0 +1,85 @@
+[
+  {
+    "categoria": "Perfil e Carteira",
+    "comandos": [
+      { "comando": "!cbcoin", "aliases": ["!economia", "!money", "!premiacao"], "descricao": "Menu principal da economia e regras locais. Admins podem usar !cbcoin on/off para ativar/desativar no grupo." },
+      { "comando": "!saldo", "aliases": [], "descricao": "Consulta rápida do saldo atual (dinheiro na carteira e no banco)." },
+      { "comando": "!perfil", "aliases": ["!perfilgamer", "!status", "!hud"], "descricao": "O HUD minimalista e premium do jogador: Nível, XP, cargos e itens no inventário." },
+      { "comando": "!listar", "aliases": ["!tarefas", "!diarias", "!farm"], "descricao": "Dashboard visual de limites diários e tarefas pendentes a fazer hoje." }
+    ]
+  },
+  {
+    "categoria": "Renda e Farm Diário",
+    "comandos": [
+      { "comando": "!trabalhar", "aliases": ["!trampo", "!job"], "descricao": "Salário garantido com sorte (dia ruim: 0.5x; dia de sorte: 2x). Ganho base de R$ 200 a R$ 360.", "cooldown": "24 horas" },
+      { "comando": "!caixa", "aliases": [], "descricao": "Bônus de login diário.", "cooldown": "24 horas" },
+      { "comando": "!pescar", "aliases": [], "descricao": "Minigame de pesca com RNG. Ter Vara de Pesca na mochila aumenta o lucro.", "cooldown": "Variável" },
+      { "comando": "!minerar", "aliases": [], "descricao": "Mineração de CBCoins. Ter Picareta na mochila aumenta o lucro.", "cooldown": "Variável" },
+      { "comando": "!golpe", "aliases": [], "descricao": "Golpe rápido na rua para ganhos variados.", "cooldown": "Variável" },
+      { "comando": "!estudar", "aliases": [], "descricao": "Estuda gastando dinheiro para ganhar grandes quantidades de XP e subir de nível.", "cooldown": "Variável" },
+      { "comando": "!resgatar", "aliases": ["!pegar", "!resgatarpremio", "!pegarpremio"], "descricao": "Resgata os Malotes (Airdrops de moedas ou itens) que caem do céu aleatoriamente. O mais rápido leva!", "cooldown": "Nenhum" }
+    ]
+  },
+  {
+    "categoria": "Empresas",
+    "comandos": [
+      { "comando": "!empresa criar <TIPO> <NOME>", "aliases": [], "descricao": "Funda uma empresa. Custo: R$ 20.000. Tipos: PESQUEIRO, MINERADORA, LOJA, FACCAO." },
+      { "comando": "!empresa coletar", "aliases": [], "descricao": "Saca o lucro passivo acumulado no cofre da empresa." },
+      { "comando": "!empresa upar", "aliases": [], "descricao": "Evolui a empresa para aumentar a renda base. Custo: Nível atual × R$ 5.000." },
+      { "comando": "!empresa info", "aliases": [], "descricao": "Visualiza o status e a quantia de dinheiro atual do cofre da sua empresa." }
+    ]
+  },
+  {
+    "categoria": "Financeiro e Mercado",
+    "comandos": [
+      { "comando": "!loja", "aliases": [], "descricao": "Compra de Itens de Defesa (Colete, Escudo, Seguro), Ataque (Armas) e Ferramentas de Farm (Vara, Picareta)." },
+      { "comando": "!investir <valor>", "aliases": [], "descricao": "Aplica dinheiro na bolsa (Day Trade) com retorno variável por risco. Pode dar lucro ou prejuízo." },
+      { "comando": "!doar @user <valor>", "aliases": [], "descricao": "Transfere CBCoins para outro usuário (Cobra uma Taxa de 3% para o Banco Central)." },
+      { "comando": "!emprestar @user <valor>", "aliases": [], "descricao": "Empresta dinheiro como agiota (com juros aplicados)." },
+      { "comando": "!pagar @user <valor>", "aliases": [], "descricao": "Quita dívida com um agiota." },
+      { "comando": "!banco", "aliases": ["!bc", "!bancacentral"], "descricao": "Consulta o saldo gigantesco do Banco Central (formado pelas taxas e fianças)." },
+      { "comando": "!roubarbanco", "aliases": ["!assaltarbanco"], "descricao": "Tenta assaltar o Banco Central. Risco extremo de ser preso e perder tudo na fiança." },
+      { "comando": "!auxilio", "aliases": [], "descricao": "Solicita auxílio emergencial do governo (liberado apenas para jogadores totalmente falidos)." },
+      { "comando": "!rocinha", "aliases": ["!favela", "!bancarocinha"], "descricao": "Consulta o saldo do caixa forte da Rocinha (acumulado por todos os pedágios do crime do grupo)." }
+    ]
+  },
+  {
+    "categoria": "Cassino e Apostas",
+    "comandos": [
+      { "comando": "!dado <valor>", "aliases": ["!rolar"], "descricao": "Rolagem de dado contra a Amanda. Se ganhar, leva a aposta multiplicada." },
+      { "comando": "!jokenpo <pedra|papel|tesoura> <valor>", "aliases": ["!apostar"], "descricao": "Pedra, Papel e Tesoura valendo moedas contra a Amanda." },
+      { "comando": "!roletarussa <valor>", "aliases": [], "descricao": "Roleta mortal. Alto risco de morte, altíssimo retorno financeiro se sobreviver." },
+      { "comando": "!bingo", "aliases": [], "descricao": "Compra cartela de bingo para sorteios e eventos do grupo." },
+      { "comando": "!rinha <galo> <valor>", "aliases": [], "descricao": "Aposta seu dinheiro em rinhas de galo clandestinas." },
+      { "comando": "!cara_coroa <valor> <lado>", "aliases": ["!coin_flip"], "descricao": "Aposta genérica rápida de Cara ou Coroa. Chance de 50/50." }
+    ]
+  },
+  {
+    "categoria": "Crimes e PvP",
+    "comandos": [
+      { "comando": "!roubar @user", "aliases": [], "descricao": "Tenta furtar até 50% do saldo do alvo sorrateiramente. Pode falhar e ter que pagar multa." },
+      { "comando": "!assaltar @user", "aliases": [], "descricao": "Assalto armado bruto. Dano maior que o roubo, mas se falhar a arma quebra na fuga." },
+      { "comando": "!arrastao", "aliases": [], "descricao": "Bonde reúne amigos para saquear o grupo. Risco de ir todos pra cadeia juntos." },
+      { "comando": "!sequestrar @user", "aliases": [], "descricao": "Prende a vítima num cativeiro e exige um valor de resgate." },
+      { "comando": "!pagarresgate @user", "aliases": [], "descricao": "Paga o resgate pedido pelo sequestrador para libertar a vítima." },
+      { "comando": "!hackear @user", "aliases": [], "descricao": "Invade a conta bancária da vítima. Facilmente bloqueado se a vítima tiver item Proteção Digital." },
+      { "comando": "!invadir @user", "aliases": [], "descricao": "Destrói agressivamente os equipamentos (itens de defesa físicos) do alvo usando explosivos." },
+      { "comando": "!invadirrocinha", "aliases": ["!roubarrocinha"], "descricao": "Tenta invadir a Rocinha para levar o cofre (5% de chance). Falhar significa perder metade de tudo que você tem!" }
+    ]
+  },
+  {
+    "categoria": "Rankings Globais",
+    "comandos": [
+      { "comando": "!rankcoins", "aliases": ["!rankcbcoin", "!topricos", "!rankreal", "!ricos"], "descricao": "Mostra os jogadores mais ricos do grupo atual (Bolso + Banco)." },
+      { "comando": "!rankxp", "aliases": [], "descricao": "Top jogadores com mais XP e de níveis mais altos no grupo." },
+      { "comando": "!rankpoder", "aliases": [], "descricao": "Score combinado de Poder militar e econômico (moedas + XP + nível + empresa)." }
+    ]
+  },
+  {
+    "categoria": "Admin e Sistema",
+    "comandos": [
+      { "comando": "!cbcoin on/off", "aliases": [], "descricao": "Liga ou desliga completamente as operações da economia no grupo atual." },
+      { "comando": "!forceairdrop", "aliases": ["!testarairdrop"], "descricao": "(Somente Admins) Força o envio imediato de um malote de Airdrop no grupo ignorando os locks, útil para debug." }
+    ]
+  }
+]

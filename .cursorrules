@@ -1,0 +1,6 @@
+# Regras do Projeto CBCoin Dashboard
+
+- **Idioma Obrigatório**: Toda a interface, textos, atributos alt de imagens, placeholders e comunicações do sistema "CBCoin" (a Economia do Rio) devem ser estritamente em **Português do Brasil (pt-BR)**.
+- **Temática Visual**: O estilo das fotos, ilustrações ou SVGs adicionados deve seguir o padrão Urbano, Dark, Neon, "Favela Digital" e "Economia Carioca".
+- **Identidade Verbal**: Use tom de voz desafiador, direto e gamificado ("Acha que tem o que precisa pra dominar o Rio?", "Assalto", "Rocinha", "Bonde", etc).
+- **Sem traduções automáticas**: Nunca traduza nomes de itens (ex: "Seguro Carioca", "Banco Central", "Malotes") para o inglês no código ou na UI. Mantenha as raízes do projeto.

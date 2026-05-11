@@ -1,0 +1,515 @@
+[
+  {
+    "categoria": "🧬 PROGRESSO",
+    "comandos": [
+      {
+        "comando": "!perfilgamer",
+        "aliases": [
+          "!status",
+          "!hud"
+        ],
+        "descricao": "!perfil: O HUD completo e definitivo do jogador, com estatísticas ricas e dados reais.",
+        "file": "perfilgamer.js"
+      },
+      {
+        "comando": "!xp",
+        "aliases": [
+          "!upar",
+          "!ajudaxp",
+          "!niveis"
+        ],
+        "descricao": "!xp: Guia completo de progressão e níveis da Amanda V4.",
+        "file": "xp.js"
+      },
+      {
+        "comando": "!estudar",
+        "aliases": [
+          "!study",
+          "!aula",
+          "!curso"
+        ],
+        "descricao": "!estudar: Foco total em ganhar XP sacrificando dinheiro.",
+        "file": "estudar.js"
+      },
+      {
+        "comando": "!prestigio",
+        "aliases": [
+          "!prestige",
+          "!ascensao"
+        ],
+        "descricao": "!prestigio: Reseta o nível 50 para ganhar bônus permanentes.",
+        "file": "prestigio.js"
+      },
+      {
+        "comando": "!rankxp",
+        "aliases": [
+          "!topxp",
+          "!niveis"
+        ],
+        "descricao": "!rankxp: Ranking de níveis e experiência do grupo.",
+        "file": "rankxp.js"
+      },
+      {
+        "comando": "!plano",
+        "aliases": [
+          "!analisar",
+          "!scan"
+        ],
+        "descricao": "!plano: Scanner Estratégico Criminal.",
+        "file": "plano.js"
+      }
+    ]
+  },
+  {
+    "categoria": "🍻 LIFESTYLE",
+    "comandos": [
+      {
+        "comando": "!beber",
+        "aliases": [
+          "!drink",
+          "!cerveja",
+          "!dose"
+        ],
+        "descricao": "!beber: Ação de vida com risco e recompensa.",
+        "file": "beber.js"
+      },
+      {
+        "comando": "!fumar",
+        "aliases": [
+          "!smoke",
+          "!beck",
+          "!cigarro"
+        ],
+        "descricao": "!fumar: Aumenta o foco e dá um pequeno boost de XP.",
+        "file": "fumar.js"
+      },
+      {
+        "comando": "!treinar",
+        "aliases": [
+          "!academia",
+          "!gym",
+          "!malhar"
+        ],
+        "descricao": "!treinar: Preparação física para crimes e ganho de XP.",
+        "file": "treinar.js"
+      },
+      {
+        "comando": "!descansar",
+        "aliases": [
+          "!sleep",
+          "!dormir",
+          "!pousar"
+        ],
+        "descricao": "!descansar: Limpa a penalidade de spam (Diminishing Returns).",
+        "file": "descansar.js"
+      },
+      {
+        "comando": "!networking",
+        "aliases": [
+          "!reuniao",
+          "!conexao",
+          "!sociedade"
+        ],
+        "descricao": "!networking: Conexões que aumentam o XP administrativo.",
+        "file": "networking.js"
+      }
+    ]
+  },
+  {
+    "categoria": "💰 FINANÇAS",
+    "comandos": [
+      {
+        "comando": "!saldo",
+        "aliases": [
+          "!carteira",
+          "!moedas"
+        ],
+        "descricao": "!saldo: Exibe balanço financeiro (Bolso + Banco).",
+        "file": "saldo.js"
+      },
+      {
+        "comando": "!depositar",
+        "aliases": [
+          "!sacar"
+        ],
+        "descricao": "!depositar / !sacar: Transferências atômicas entre bolso e banco.",
+        "file": "conta.js"
+      },
+      {
+        "comando": "!depositar",
+        "aliases": [
+          "!sacar"
+        ],
+        "descricao": "!depositar / !sacar: Transferências atômicas entre bolso e banco.",
+        "file": "conta.js"
+      },
+      {
+        "comando": "!doar",
+        "aliases": [
+          "!pix",
+          "!transferir",
+          "!dar"
+        ],
+        "descricao": "!doar: Transferência de CBCoins entre usuários (Taxa 3%).",
+        "file": "doar.js"
+      },
+      {
+        "comando": "!doar",
+        "aliases": [
+          "!pix",
+          "!transferir",
+          "!dar"
+        ],
+        "descricao": "!doar: Transferência de CBCoins entre usuários (Taxa 3%).",
+        "file": "doar.js"
+      },
+      {
+        "comando": "!extrato",
+        "aliases": [
+          "!historico"
+        ],
+        "descricao": "!extrato: Exibe o histórico consolidado de finanças no privado.",
+        "file": "extrato.js"
+      },
+      {
+        "comando": "!depositar",
+        "aliases": [
+          "!sacar"
+        ],
+        "descricao": "!depositar / !sacar: Transferências atômicas entre bolso e banco.",
+        "file": "conta.js"
+      },
+      {
+        "comando": "!banco",
+        "aliases": [
+          "!bc",
+          "!bancacentral",
+          "!roubarbanco",
+          "!assaltarbanco"
+        ],
+        "descricao": "!banco: Consulta saldo central ou tenta assalto (50% real, 1% exibido).",
+        "file": "banco.js"
+      },
+      {
+        "comando": "!caixa",
+        "aliases": [
+          "!diaria",
+          "!daily",
+          "!lootbox"
+        ],
+        "descricao": "!caixa: Bônus de login diário com streak crescente.",
+        "file": "caixa.js"
+      }
+    ]
+  },
+  {
+    "categoria": "⚒️ FARM & RENDA",
+    "comandos": [
+      {
+        "comando": "!trabalhar",
+        "aliases": [
+          "!trampo",
+          "!job",
+          "!work"
+        ],
+        "descricao": "!trabalhar: Renda diária baseada em streak e mercado.",
+        "file": "trabalhar.js"
+      },
+      {
+        "comando": "!minerar",
+        "aliases": [
+          "!minar",
+          "!mine"
+        ],
+        "descricao": "!minerar: Mineração de moedas e XP com itens de raridade variada.",
+        "file": "minerar.js"
+      },
+      {
+        "comando": "!pescar",
+        "aliases": [
+          "!pesca",
+          "!fish"
+        ],
+        "descricao": "!pescar: Minigame de pesca com RNG de raridade e bônus de mercado.",
+        "file": "pescar.js"
+      },
+      {
+        "comando": "!resgatar",
+        "aliases": [
+          "!pegar",
+          "!resgatarpremio",
+          "!pegarpremio"
+        ],
+        "descricao": "!resgatar: Resgata o Airdrop (moedas ou itens) do grupo.",
+        "file": "resgatar.js"
+      },
+      {
+        "comando": "!auxilio",
+        "aliases": [
+          "!bolsafamilia",
+          "!bf",
+          "!governo"
+        ],
+        "descricao": "!auxilio: Benefício social progressivo baseado no saldo atual.",
+        "file": "auxilio.js"
+      },
+      {
+        "comando": "!procurado",
+        "aliases": [
+          "!procurados",
+          "!ficha"
+        ],
+        "descricao": "!policia: Sistema de segurança pública. !procurado: Lista os mais procurados do grupo. !ficha <@user>: Mostra a ficha criminal de alguém. !denunciar <@user>: X-9.",
+        "file": "policia.js"
+      }
+    ]
+  },
+  {
+    "categoria": "🥷 CRIMES & PvP",
+    "comandos": [
+      {
+        "comando": "!roubar",
+        "aliases": [
+          "!rob",
+          "!furtar",
+          "!roubo"
+        ],
+        "descricao": "roubar.js — Crime PvP: roubo rápido de saldo. Aliases: !roubar | !rob | !furtar",
+        "file": "roubar.js"
+      },
+      {
+        "comando": "!assaltar",
+        "aliases": [
+          "!assalto"
+        ],
+        "descricao": "!assaltar: Crime PvP pesado. Requer arma EQUIPADA.",
+        "file": "assaltar.js"
+      },
+      {
+        "comando": "!arrastao",
+        "aliases": [
+          "!roubarlocal",
+          "!assaltar_local"
+        ],
+        "descricao": "!arrastao: Crime PvE em locais icônicos do Rio.",
+        "file": "arrastao.js"
+      },
+      {
+        "comando": "!hackear",
+        "aliases": [
+          "!hacker",
+          "!root",
+          "!ddos"
+        ],
+        "descricao": "!hackear: Crime digital. Ignora defesas físicas, mas falha contra Antivírus.",
+        "file": "hackear.js"
+      },
+      {
+        "comando": "!invadir",
+        "aliases": [
+          "!sabotar",
+          "!breach"
+        ],
+        "descricao": "!invadir: Sabotagem pesada. Destrói itens e rouba o BANCO.",
+        "file": "invadir.js"
+      },
+      {
+        "comando": "!sequestrar",
+        "aliases": [
+          "!sequestro",
+          "!raptar"
+        ],
+        "descricao": "!sequestrar: Crime PvP. Prende o alvo e exige resgate para liberação.",
+        "file": "sequestrar.js"
+      },
+      {
+        "comando": "!suborno",
+        "aliases": [
+          "!propina",
+          "!limparficha",
+          "!arrego"
+        ],
+        "descricao": "!suborno: Paga para limpar as estrelas de procurado.",
+        "file": "suborno.js"
+      },
+      {
+        "comando": "!vinganca",
+        "aliases": [
+          "!vingança",
+          "!revenge"
+        ],
+        "descricao": "vinganca.js — Contra-ataque para quem foi roubado recentemente. Alias: !vinganca | !revenge",
+        "file": "vinganca.js"
+      },
+      {
+        "comando": "!denunciar",
+        "aliases": [
+          "!x9",
+          "!dedurar"
+        ],
+        "descricao": "Consulte o comando no bot para mais detalhes.",
+        "file": "denunciar.js"
+      },
+      {
+        "comando": "!fugir",
+        "aliases": [
+          "!fuga"
+        ],
+        "descricao": "!fugir: Tenta escapar da cadeia. Sucesso zera a pena. Falha aumenta o wantedLevel e o tempo na cadeia.",
+        "file": "fugir.js"
+      },
+      {
+        "comando": "!cadeia",
+        "aliases": [
+          "!statuscrime",
+          "!pagarfianca"
+        ],
+        "descricao": "!cadeia: Mostra tempo preso e opção de pagar fiança.",
+        "file": "cadeia.js"
+      },
+      {
+        "comando": "!pagarresgate",
+        "aliases": [
+          "!resgate",
+          "!libertar"
+        ],
+        "descricao": "!pagarresgate: Liberta uma vítima de sequestro pagando o valor exigido.",
+        "file": "pagarresgate.js"
+      },
+      {
+        "comando": "!estrela",
+        "aliases": [
+          "!estrelas",
+          "!wanted",
+          "!procurado"
+        ],
+        "descricao": "!estrela: Consulta rápida do Wanted Level (Nível de Procurado).",
+        "file": "estrela.js"
+      }
+    ]
+  },
+  {
+    "categoria": "🏢 NEGÓCIOS",
+    "comandos": [
+      {
+        "comando": "!empresa",
+        "aliases": [
+          "!negocio",
+          "!company"
+        ],
+        "descricao": "Consulte o comando no bot para mais detalhes.",
+        "file": "empresa.js"
+      },
+      {
+        "comando": "!loja",
+        "aliases": [
+          "!shop",
+          "!comprar"
+        ],
+        "descricao": "!loja: Compras de equipamentos com preços dinâmicos.",
+        "file": "loja.js"
+      },
+      {
+        "comando": "!mercado",
+        "aliases": [
+          "!bolsa",
+          "!economia"
+        ],
+        "descricao": "!mercado: Exibe o status econômico global (Bolsa de Valores).",
+        "file": "mercado.js"
+      },
+      {
+        "comando": "!inventario",
+        "aliases": [
+          "!mochila",
+          "!bolsa",
+          "!inv"
+        ],
+        "descricao": "!inventario: Exibe itens e a fila de equipamentos automáticos.",
+        "file": "inventario.js"
+      },
+      {
+        "comando": "!rankcoins",
+        "aliases": [
+          "!ricos",
+          "!rankreal",
+          "!rankcbcoin",
+          "!top10",
+          "!topricos"
+        ],
+        "descricao": "!rankcoins: Ranking de riqueza (Bolso + Banco) do grupo.",
+        "file": "rankeconomia.js"
+      }
+    ]
+  },
+  {
+    "categoria": "🎰 ENTRETENIMENTO",
+    "comandos": [
+      {
+        "comando": "!dado",
+        "aliases": [
+          "!jokenpo",
+          "!apostar",
+          "!rolar",
+          "!cara_coroa",
+          "!coin_flip"
+        ],
+        "descricao": "!apostar: Minigames de apostas (Dado, Jokenpo, Cara/Coroa).",
+        "file": "apostar.js"
+      },
+      {
+        "comando": "!rinha",
+        "aliases": [
+          "!luta",
+          "!battle"
+        ],
+        "descricao": "!rinha: Apostas em lutas de galo com RNG de resultado.",
+        "file": "rinha.js"
+      },
+      {
+        "comando": "!rocinha",
+        "aliases": [
+          "!favela",
+          "!bancarocinha",
+          "!roubarrocinha",
+          "!invadirrocinha"
+        ],
+        "descricao": "!rocinha: Consulta saldo do caixa da Rocinha ou tenta invadir (50% real, 1% exibido).",
+        "file": "rocinha.js"
+      },
+      {
+        "comando": "!roletarussa",
+        "aliases": [
+          "!roleta",
+          "!rr"
+        ],
+        "descricao": "!roletarussa: Jogo de alto risco. 1 em 6 chances de ser removido do grupo.",
+        "file": "roletarussa.js"
+      },
+      {
+        "comando": "!investir",
+        "aliases": [
+          "!trade",
+          "!bolsa"
+        ],
+        "descricao": "!investir: Investimento de risco (Day Trade).",
+        "file": "investir.js"
+      }
+    ]
+  },
+  {
+    "categoria": "OUTROS",
+    "comandos": [
+      {
+        "comando": "!listar",
+        "aliases": [
+          "!tarefas",
+          "!diarias",
+          "!farm"
+        ],
+        "descricao": "!listar: Dashboard de limites diários e tarefas pendentes.",
+        "file": "listar.js"
+      }
+    ]
+  }
+]
